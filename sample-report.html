@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>System Health Report - CORP-WKSTN-01</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f4f6f9;
+      color: #1f2937;
+      margin: 0;
+      padding: 24px;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 20px 24px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0 0 6px 0;
+      font-size: 22px;
+    }
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 16px;
+      color: #0f172a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 10px;
+      border-bottom: 1px solid #e2e8f0;
+      vertical-align: top;
+      word-break: break-word;
+    }
+    th {
+      background: #f8fafc;
+      color: #334155;
+      font-weight: 600;
+    }
+    td:first-child {
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background: #fafbfc;
+    }
+    .ok {
+  color: #15803d;
+  font-weight: 600;
+}
+.errors td:nth-child(2) {
+  white-space: nowrap;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Windows System Health Report</h1>
+      <p>Host: CORP-WKSTN-01 | Generated: 2026-12-12 12:02:42</p>
+    </header>
+
+    <div class="card">
+      <h2>System Overview</h2>
+      <table>
+<tr><td>Computer Name:</td><td>CORP-WKSTN-01</td></tr>
+<tr><td>OS Version:</td><td>Microsoft Windows 11 Home</td></tr>
+<tr><td>Last Reboot:</td><td>12/12/2026 7:26:30 AM</td></tr>
+<tr><td>System Uptime:</td><td>0d 4h 36m</td></tr>
+<tr><td>RAM Available:</td><td>16.25 GB / 31.65 GB</td></tr>
+</table>
+
+    </div>
+
+    <div class="card">
+      <h2>Disk Health</h2>
+      <table>
+<colgroup><col/><col/><col/><col/><col/></colgroup>
+<tr><th>DriveLetter</th><th>HealthStatus</th><th>Free (GB)</th><th>Total (GB)</th><th>Free (%)</th></tr>
+<tr><td>C</td><td>Healthy</td><td>225.67</td><td>453.69</td><td>49.7</td></tr>
+<tr><td>D</td><td>Healthy</td><td>0</td><td>21.46</td><td>0</td></tr>
+<tr><td>E</td><td>Healthy</td><td>559.23</td><td>1863</td><td>30</td></tr>
+</table>
+
+    </div>
+
+    <div class="card">
+      <h2>Top 5 CPU Processes</h2>
+      <table>
+<colgroup><col/><col/><col/></colgroup>
+<tr><th>ProcessName</th><th>Id</th><th>CPU (Sec)</th></tr>
+<tr><td>ms-teams</td><td>11404</td><td>1879.25</td></tr>
+<tr><td>OUTLOOK</td><td>32984</td><td>952.09</td></tr>
+<tr><td>OneDrive</td><td>3516</td><td>825.75</td></tr>
+<tr><td>audiodg</td><td>6644</td><td>480.17</td></tr>
+<tr><td>msedge</td><td>30352</td><td>453.69</td></tr>
+</table>
+
+    </div>
+
+    <div class="card">
+      <h2>Network &amp; DNS Check</h2>
+      <table>
+<tr><td>Target:</td><td>google.com (142.251.35.110)</td></tr>
+<tr><td>Interface:</td><td>Wi-Fi</td></tr>
+<tr><td>Ping Success:</td><td>True</td></tr>
+<tr><td>Latency (RTT):</td><td>60 ms</td></tr>
+</table>
+
+    </div>
+
+    <div class="card errors">
+      <h2>Recent System Errors (Last 5)</h2>
+      <table>
+<colgroup><col/><col/><col/><col/></colgroup>
+<tr><th>TimeCreated</th><th>Id</th><th>ProviderName</th><th>Message</th></tr>
+<tr><td>12/12/2026 7:26:54 AM</td><td>2042</td><td>Microsoft-Windows-Windows Firewall With Advanced Security</td><td>Config Read Failed
+
+Config:	18
+Error:	Access is denied.</td></tr>
+<tr><td>12/12/2026 7:26:53 AM</td><td>2042</td><td>Microsoft-Windows-Windows Firewall With Advanced Security</td><td>Config Read Failed
+
+Config:	18
+Error:	Access is denied.</td></tr>
+<tr><td>12/12/2026 7:26:52 AM</td><td>7024</td><td>Service Control Manager</td><td>The XboxService service terminated with the following service-specific error: 
+No such interface supported</td></tr>
+<tr><td>12/11/2026 11:38:34 PM</td><td>10010</td><td>Microsoft-Windows-DistributedCOM</td><td>The server {9BA05972-F6A8-11CF-A442-00A0C90A8F39} did not register with DCOM within the required timeout.</td></tr>
+<tr><td>12/11/2026 11:38:30 PM</td><td>10010</td><td>Microsoft-Windows-DistributedCOM</td><td>The server {FD06603A-2BDF-4BB1-B7DF-5DC68F353601} did not register with DCOM within the required timeout.</td></tr>
+</table>
+
+    </div>
+  </div>
+</body>
+</html>
